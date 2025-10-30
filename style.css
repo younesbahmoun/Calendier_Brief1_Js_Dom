@@ -1,0 +1,104 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* body {
+  width: 100vw;
+  height: 100vh;
+} */
+
+.container {
+  margin: 0 20px;
+  border: 1px solid black;
+  display: flex;
+  flex-direction: column;
+}
+
+.mois {
+  padding: 10px;
+  display: flex;
+  justify-content: space-between;
+  background-color: aqua;
+}
+
+.days {
+  padding: 10px;
+  display: flex;
+  justify-content: space-around;
+}
+
+.reservations {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  grid-template-rows: repeat(1, 100px);
+  /* justify-content: space-between; */
+  /* background-color: aqua; */
+}
+
+.reservations div {
+  border: 1px solid black;
+}
+
+.containers {
+  width: 100%;
+  /* height: calc(100% - 100px); */
+  display: grid;
+  place-content: center;
+  background-color: rgba(9, 9, 9, 0.299);
+
+  position: fixed;
+  height: 100%;
+  backdrop-filter: blur(10px);
+  top: 0;
+  left: 0;
+  display: none;
+}
+
+.non {
+  height: 400px;
+  width: 500px;
+  padding: 20px;
+  background-color: white;
+  display: grid;
+  grid-template-columns: 1fr;
+  grid-template-rows: 15% 70% 15%;
+  /* flex-direction: column; */
+  /* justify-content: space-between; */
+  /* align-items: center; */ /*center horizontal*/
+  border-radius: 10px;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+}
+
+input {
+    width: 100%;
+    padding: 8px 0;
+    border-radius: 5px;
+
+}
+
+.formul {
+    /* width: 100%; */
+    display: grid;
+    grid-template-columns: 1fr;
+    /* align-items: space-between; */
+}
+
+#button {
+    border-radius: 10px;
+    background-color: blue;
+    color: white;
+    width: 100px;
+    height: 40px;
+}
+
+
+/* .formul {
+  display: grid;
+  grid-template-columns: repeat(2, 45%);
+} */
